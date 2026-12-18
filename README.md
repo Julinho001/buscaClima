@@ -133,3 +133,105 @@ O projeto utiliza a Open-Meteo:
 ## Licença
 
 Este projeto utiliza a licença MIT.
+
+## Como executar o projeto
+
+### 1. Pré-requisitos
+
+- Python 3.15.3 instalado.
+- Git instalado.
+- Conexão com a internet.
+
+### 2. Clonar o repositório
+
+Abra o terminal e execute:
+
+git clone https://github.com/Julinho001/buscaClima.git
+
+Entre na pasta:
+
+cd buscaClima
+
+### 3. Criar ambiente virtual
+
+python -m venv .venv
+
+### 4. Ativar o ambiente virtual
+
+No Windows:
+
+.venv\Scripts\activate
+
+### 5. Instalar as dependências
+
+pip install -r requirements.txt
+
+### 6. Iniciar a aplicação
+
+python app.py
+
+### 7. Endereço da API
+
+Após iniciar, a API estará disponível em:
+
+http://127.0.0.1:5000
+
+O endpoint para consulta do clima é:
+
+POST http://127.0.0.1:5000/api/clima
+
+## Exemplo de requisição
+
+**Método:** POST
+
+**URL:** http://127.0.0.1:5000/api/clima
+
+**Cabeçalho:**
+
+Content-Type: application/json
+
+**Corpo da requisição (JSON):**
+
+{
+  "cidade": "Recife"
+}
+
+
+## Exemplo de resposta
+
+A resposta abaixo é ilustrativa. Os valores reais dependem da consulta realizada:
+
+{
+  "cidade": "Recife",
+  "pais": "Brasil",
+  "latitude": -8.05,
+  "longitude": -34.9,
+  "temperatura_c": 29.5,
+  "sensacao_termica_c": 32.1,
+  "umidade_percentual": 75,
+  "codigo_meteorologico": 2,
+  "velocidade_vento": 18.4,
+  "unidade_vento": "km/h",
+  "horario": "2026-12-17T15:00"
+}
+
+## APIs externas utilizadas
+
+O projeto utiliza os serviços gratuitos da Open-Meteo para consultar informações meteorológicas.
+
+- **Geocoding API:** https://geocoding-api.open-meteo.com/v1/search
+- **Weather Forecast API:** https://api.open-meteo.com/v1/forecast
+- **Site oficial:** https://open-meteo.com/
+
+É necessária uma conexão ativa com a internet para realizar as consultas.
+
+## Tratamento de erros
+
+A API realiza validações e pode retornar os seguintes erros:
+
+- **400 Bad Request:** JSON inválido, cidade ausente ou campo cidade vazio.
+- **404 Not Found:** cidade não encontrada.
+- **502 Bad Gateway:** falha na comunicação ou resposta inválida da API externa.
+- **504 Gateway Timeout:** tempo limite excedido durante a consulta.
+
+As respostas de erro são retornadas em formato JSON.
