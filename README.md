@@ -204,17 +204,22 @@ A resposta abaixo é ilustrativa. Os valores reais dependem da consulta realizad
 {
   "cidade": "Recife",
   "pais": "Brasil",
-  "latitude": -8.05,
-  "longitude": -34.9,
-  "temperatura_c": 29.5,
-  "sensacao_termica_c": 32.1,
-  "umidade_percentual": 75,
-  "codigo_meteorologico": 2,
-  "velocidade_vento": 18.4,
-  "unidade_vento": "km/h",
-  "horario": "2026-12-17T15:00"
+  "coordenadas": {
+    "latitude": -8.05389,
+    "longitude": -34.88111
+  },
+  "clima": {
+    "temperatura": 27.4,
+    "sensacao_termica": 31.9,
+    "umidade_relativa": 81,
+    "codigo_meteorologico": 51,
+    "velocidade_vento": 10.3,
+    "unidade_temperatura": "°C",
+    "unidade_umidade": "%",
+    "unidade_velocidade_vento": "km/h",
+    "horario": "2026-12-17T23:00"
+  }
 }
-
 ## APIs externas utilizadas
 
 O projeto utiliza os serviços gratuitos da Open-Meteo para consultar informações meteorológicas.
