@@ -35,7 +35,7 @@ O sistema utiliza a API Open-Meteo para localizar as coordenadas geográficas da
 Clone o repositório:
 
 ```bash
-git clone LINK_DO_REPOSITORIO
+git clone https://github.com/Julinho001/buscaClima.git
 cd buscaClima
 ```
 
