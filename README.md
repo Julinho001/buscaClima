@@ -1,6 +1,16 @@
 
 # BuscaClima
 
+## Tecnologias e versões utilizadas
+
+- **Linguagem:** Python 3.15.3
+- **Framework:** Flask 3.1.3
+- **Biblioteca para requisições HTTP:** Requests 2.34.2
+- **Gerenciador de pacotes:** pip
+- **Controle de versão:** Git 2.51.1
+- **Editor utilizado:** Visual Studio Code
+- **Sistema operacional utilizado no desenvolvimento:** Windows
+
 ## Identificação do aluno
 
 - Nome: Julio Cesar Mendonça de Souza
