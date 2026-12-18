@@ -86,9 +86,6 @@ Corpo da requisição:
   "cidade": "Recife"
 
 }
-### Exemplo de resposta esperada
-
-A API retorna os dados meteorológicos consultados em tempo real na Open-Meteo. Os valores abaixo são apenas ilustrativos; a resposta real varia conforme a cidade e o horário da consulta.
 
 ```json
 {
