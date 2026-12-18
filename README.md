@@ -84,7 +84,33 @@ Corpo da requisição:
 ```json
 {
   "cidade": "Recife"
+
 }
+### Exemplo de resposta esperada
+
+A API retorna os dados meteorológicos consultados em tempo real na Open-Meteo. Os valores abaixo são apenas ilustrativos; a resposta real varia conforme a cidade e o horário da consulta.
+
+```json
+{
+  "cidade": "Recife",
+  "pais": "Brasil",
+  "coordenadas": {
+    "latitude": -8.05,
+    "longitude": -34.9
+  },
+  "clima": {
+    "temperatura": 29.5,
+    "sensacao_termica": 32.1,
+    "umidade_relativa": 75,
+    "codigo_meteorologico": 2,
+    "velocidade_vento": 18.4,
+    "unidade_velocidade_vento": "km/h",
+    "horario": "2026-12-17T10:00"
+  }
+}
+```
+
+**Observação:** os valores são fictícios e servem apenas para demonstrar o formato. A aplicação consulta dados reais da Open-Meteo.
 ```
 
 ## API externa
